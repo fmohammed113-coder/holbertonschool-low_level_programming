@@ -1,5 +1,4 @@
 #include <stdio.h>
-__extension__ typedef long long int long_long_t;
 /**
  * main - prints the sizes of data types
  *
@@ -7,6 +6,8 @@ __extension__ typedef long long int long_long_t;
  */
 int main(void)
 {
+	__extension__ long long int number;
+
 	printf("Size of a char: %lu byte(s)\n",
 	       (unsigned long)sizeof(char));
 	printf("Size of an int: %lu byte(s)\n",
@@ -14,7 +15,7 @@ int main(void)
 	printf("Size of a long int: %lu byte(s)\n",
 	       (unsigned long)sizeof(long int));
 	printf("Size of a long long int: %lu byte(s)\n",
-	       (unsigned long)sizeof(long_long_t));
+	       (unsigned long)sizeof(number));
 	printf("Size of a float: %lu byte(s)\n",
 	       (unsigned long)sizeof(float));
 
