@@ -1,3 +1,10 @@
+#include <stdio.h>
+
+/**
+ * main - Prints FizzBuzz from 1 to 100
+ *
+ * Return: Always 0 (Success)
+ */
 int main(void)
 {
 	int i;
